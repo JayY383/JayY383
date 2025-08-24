@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Jaylin 
 
-<!--
-**JayY383/JayY383** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a **Data Analyst transitioning to Data Science** with a strong background in SQL, Python, and data visualization.  
+Currently, I’m pursuing my **Master’s in Analytics at Georgia Tech** while seeking opportunities in Data Analytics and Data Science.  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Skills
+- **Programming & Data**: Python, SQL, Pandas, Scikit-Learn  
+- **Tools**: Excel, Power BI, Git  
+- **Focus Areas**: Data cleaning, visualization, statistical modeling, machine learning  
+
+---
+
+## 📂 Featured Projects
+- 📚 **Book Tracker** – Python + SQL app to log and analyze personal reading data  
+- 🎬 **Movie Database** – Automated system pulling metadata from APIs and syncing with Google Sheets + Postgres  
+- 💰 **Financial Tracker** – Personal finance manager with expense tracking and analytics  
+
+---
+
+## 🌱 About Me
+Outside of work and studies, you’ll find me:
+- 🎬 Movie Buff  
+- 📚 Book Lover  
+- 🥾 Hiking and exploring the outdoors  
+
+---
+
+## 🔗 Connect
+[LinkedIn](www.linkedin.com/in/jaylin-young)  
